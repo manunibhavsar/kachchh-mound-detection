@@ -47,8 +47,6 @@ var composite = s1_composite.addBands(s2_composite);
 
 print('Composite bands:', composite.bandNames());
 
-// ---- Training data ----
-
 // ---- Landcover for stratified negatives ----
 var worldcover = ee.Image('ESA/WorldCover/v200/2021').select('Map').clip(geometry);
 
